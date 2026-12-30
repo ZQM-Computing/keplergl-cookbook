@@ -1,2 +1,2 @@
-setuptools==80.9.0
+setuptools==84.1.0
 keplergl==0.3.7
