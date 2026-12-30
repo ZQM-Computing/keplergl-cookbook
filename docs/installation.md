@@ -10,7 +10,7 @@ Create a dedicated Python 3.12 environment:
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install "setuptools==80.9.0" "keplergl==0.3.7"
+python -m pip install -r requirements.txt
 python -c "import keplergl; print('keplergl import OK')"
 ```
 
